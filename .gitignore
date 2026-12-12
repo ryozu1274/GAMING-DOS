@@ -1,0 +1,17 @@
+# Build output
+/output/
+/work/
+
+# Local backups
+/backups/
+
+# Compiled files
+*.o
+*.out
+*.iso
+
+# Temporary files
+*~
+
+# Sensitive system files
+/profile/airootfs/etc/shadow
